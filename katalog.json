@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "updated": "2026-12-08",
+  "inverters": [
+    { "manufacturer": "Beispiel-WR", "model": "Hybrid 6.0", "acPowerKw": 6.0, "maxDcVoltage": 1000, "mppt": 2, "maxInputCurrent": 16, "phases": 3 },
+    { "manufacturer": "Beispiel-WR", "model": "Hybrid 10.0", "acPowerKw": 10.0, "maxDcVoltage": 1000, "mppt": 2, "maxInputCurrent": 16, "phases": 3 },
+    { "manufacturer": "Beispiel-WR", "model": "String 3.6", "acPowerKw": 3.68, "maxDcVoltage": 600, "mppt": 1, "maxInputCurrent": 15, "phases": 1 }
+  ],
+  "modules": [
+    { "manufacturer": "Beispiel-Modul", "model": "BM-430 Full Black", "powerWp": 430, "voc": 38.9, "isc": 14.1, "vmpp": 32.4, "impp": 13.3, "maxSystemVoltage": 1500, "tempCoeffVoc": -0.25 },
+    { "manufacturer": "Beispiel-Modul", "model": "BM-500 Glas-Glas", "powerWp": 500, "voc": 44.8, "isc": 14.0, "vmpp": 37.3, "impp": 13.4, "maxSystemVoltage": 1500, "tempCoeffVoc": -0.25 }
+  ],
+  "storage": [
+    { "manufacturer": "Beispiel-Speicher", "model": "HV 10.2", "capacityKwh": 10.2 }
+  ],
+  "wallboxes": [
+    { "manufacturer": "Beispiel-Wallbox", "model": "Home 11", "powerKw": 11, "rcd": "RDC-DD 6 mA DC integriert" },
+    { "manufacturer": "Beispiel-Wallbox", "model": "Home 22", "powerKw": 22, "rcd": "RDC-DD 6 mA DC integriert" }
+  ],
+  "meters": [
+    { "manufacturer": "Beispiel", "model": "Installationstester IT-1", "serial": "A-10001", "calibrationUntil": "03/2027" },
+    { "manufacturer": "Beispiel", "model": "PV-Tester PV-1", "serial": "A-10002", "calibrationUntil": "06/2027" },
+    { "manufacturer": "Beispiel", "model": "Gerätetester GT-1", "serial": "A-10003", "calibrationUntil": "01/2027" }
+  ]
+}
