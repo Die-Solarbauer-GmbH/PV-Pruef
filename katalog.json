@@ -158,6 +158,7 @@
     {"manufacturer": "Fronius", "model": "Wattpilot Home 22 J 2.0", "powerKw": 22, "phases": 3, "rcd": "Fehlerstrom-Schutzeinrichtung 20 mA AC, 6 mA DC im Gerät integriert", "connector": "Typ 2 Steckdose (mechanische Verriegelung)", "source": "Datenblatt Fronius Wallbox Wattpilot.pdf"}
   ],
   "meters": [
+    {"category": "Installationstester", "label": "Fluke FLK-1663", "inventoryNumber": "W1-106", "calibrationUntil": "08.07.2027"},
     {"category": "PV-Messgerät", "label": "Benning PV 125", "inventoryNumber": "W1-112", "serial": "39T-0687", "calibrationUntil": "27.11.2027"}
   ]
 }
